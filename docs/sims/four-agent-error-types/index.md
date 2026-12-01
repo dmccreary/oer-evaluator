@@ -1,9 +1,9 @@
 ---
 title: "Four Ways an Agent Gets It Wrong"
 description: "Four field-guide cards for the agent error types, each with what it looks like, how a reviewer catches it, and how a prompt prevents it, plus the worked example \"A 9 that should be a 5\"."
-image: /sims/four-agent-error-types/four-agent-error-types.png
-og:image: /sims/four-agent-error-types/four-agent-error-types.png
-twitter:image: /sims/four-agent-error-types/four-agent-error-types.png
+image: sims/four-agent-error-types/four-agent-error-types.png
+og:image: sims/four-agent-error-types/four-agent-error-types.png
+twitter:image: sims/four-agent-error-types/four-agent-error-types.png
 social:
    cards: false
 status: built

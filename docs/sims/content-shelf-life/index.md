@@ -1,9 +1,9 @@
 ---
 title: "How Fast Does Content Spoil?"
 description: "A three-shelf market stall that sorts six kinds of content by how quickly they go out of date, with a date stamp telling a reviewer how often to check each one."
-image: /sims/content-shelf-life/content-shelf-life.png
-og:image: /sims/content-shelf-life/content-shelf-life.png
-twitter:image: /sims/content-shelf-life/content-shelf-life.png
+image: sims/content-shelf-life/content-shelf-life.png
+og:image: sims/content-shelf-life/content-shelf-life.png
+twitter:image: sims/content-shelf-life/content-shelf-life.png
 social:
    cards: false
 status: built

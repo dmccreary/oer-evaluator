@@ -1,9 +1,9 @@
 ---
 title: "From Ten Scores to One Decision"
 description: "A funnel that narrows ten metric scores to two subtotals, a total out of 100, a score band, and one decision, with the floor shown as a gate."
-image: /sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
-og:image: /sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
-twitter:image: /sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
+image: sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
+og:image: sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
+twitter:image: sims/ten-scores-to-one-decision/ten-scores-to-one-decision.png
 social:
    cards: false
 status: built

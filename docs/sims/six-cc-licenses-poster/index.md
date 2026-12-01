@@ -1,9 +1,9 @@
 ---
 title: Six Creative Commons Licenses Poster
 description: Explore a poster of the six Creative Commons licenses, then click the panel that matches each of six descriptions.
-image: /sims/six-cc-licenses-poster/six-cc-licenses-poster.png
-og:image: /sims/six-cc-licenses-poster/six-cc-licenses-poster.png
-twitter:image: /sims/six-cc-licenses-poster/six-cc-licenses-poster.png
+image: sims/six-cc-licenses-poster/six-cc-licenses-poster.png
+og:image: sims/six-cc-licenses-poster/six-cc-licenses-poster.png
+twitter:image: sims/six-cc-licenses-poster/six-cc-licenses-poster.png
 social:
    cards: false
 status: built

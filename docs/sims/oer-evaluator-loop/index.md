@@ -1,9 +1,9 @@
 ---
 title: "The OER Evaluator Loop"
 description: "A closed loop with eight numbered stations that shows how the chapters fit together, and why test results are used to calibrate the AI agent."
-image: /sims/oer-evaluator-loop/oer-evaluator-loop.png
-og:image: /sims/oer-evaluator-loop/oer-evaluator-loop.png
-twitter:image: /sims/oer-evaluator-loop/oer-evaluator-loop.png
+image: sims/oer-evaluator-loop/oer-evaluator-loop.png
+og:image: sims/oer-evaluator-loop/oer-evaluator-loop.png
+twitter:image: sims/oer-evaluator-loop/oer-evaluator-loop.png
 social:
    cards: false
 status: built

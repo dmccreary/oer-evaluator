@@ -1,9 +1,9 @@
 ---
 title: "Model, Assistant, Agent, Skill"
 description: "Four stacked layers, each built on the one below it: a language model, an AI assistant, an AI agent, and an agent skill, with the book's own example for each."
-image: /sims/model-assistant-agent-skill/model-assistant-agent-skill.png
-og:image: /sims/model-assistant-agent-skill/model-assistant-agent-skill.png
-twitter:image: /sims/model-assistant-agent-skill/model-assistant-agent-skill.png
+image: sims/model-assistant-agent-skill/model-assistant-agent-skill.png
+og:image: sims/model-assistant-agent-skill/model-assistant-agent-skill.png
+twitter:image: sims/model-assistant-agent-skill/model-assistant-agent-skill.png
 social:
    cards: false
 status: built

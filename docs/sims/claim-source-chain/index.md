@@ -1,9 +1,9 @@
 ---
 title: "Following a Claim Back to Its Source"
 description: "A chain of four links that follows the claim \"Wetlands filter pollutants\" from a footnote to a textbook, a review article, and the study where the measurement was made."
-image: /sims/claim-source-chain/claim-source-chain.png
-og:image: /sims/claim-source-chain/claim-source-chain.png
-twitter:image: /sims/claim-source-chain/claim-source-chain.png
+image: sims/claim-source-chain/claim-source-chain.png
+og:image: sims/claim-source-chain/claim-source-chain.png
+twitter:image: sims/claim-source-chain/claim-source-chain.png
 social:
    cards: false
 status: built

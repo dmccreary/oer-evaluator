@@ -1,9 +1,9 @@
 ---
 title: "Free Is Not Open: Price and Permission"
 description: "A two-by-two matrix that shows price and permission are separate dials, so a free resource can be closed and a paid copy of an open resource can still be open."
-image: /sims/price-and-permission/price-and-permission.png
-og:image: /sims/price-and-permission/price-and-permission.png
-twitter:image: /sims/price-and-permission/price-and-permission.png
+image: sims/price-and-permission/price-and-permission.png
+og:image: sims/price-and-permission/price-and-permission.png
+twitter:image: sims/price-and-permission/price-and-permission.png
 social:
    cards: false
 status: built

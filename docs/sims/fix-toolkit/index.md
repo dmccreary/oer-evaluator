@@ -1,9 +1,9 @@
 ---
 title: "The Fix Toolkit"
 description: "A pegboard of thirteen tools, one for each fix in Chapter 15, hung in eight panels by the metric each mainly raises, each with a human-check badge."
-image: /sims/fix-toolkit/fix-toolkit.png
-og:image: /sims/fix-toolkit/fix-toolkit.png
-twitter:image: /sims/fix-toolkit/fix-toolkit.png
+image: sims/fix-toolkit/fix-toolkit.png
+og:image: sims/fix-toolkit/fix-toolkit.png
+twitter:image: sims/fix-toolkit/fix-toolkit.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: "Weak Prompt, Strong Prompt"
 description: "Two prompt cards side by side, each divided into the five parts of a prompt; the weak card fills one band and leaves four empty, and the strong card fills all five."
-image: /sims/weak-and-strong-prompt/weak-and-strong-prompt.png
-og:image: /sims/weak-and-strong-prompt/weak-and-strong-prompt.png
-twitter:image: /sims/weak-and-strong-prompt/weak-and-strong-prompt.png
+image: sims/weak-and-strong-prompt/weak-and-strong-prompt.png
+og:image: sims/weak-and-strong-prompt/weak-and-strong-prompt.png
+twitter:image: sims/weak-and-strong-prompt/weak-and-strong-prompt.png
 social:
    cards: false
 status: built

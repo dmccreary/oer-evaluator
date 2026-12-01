@@ -1,9 +1,9 @@
 ---
 title: Inter-Rater Agreement Explorer
 description: Explore how two reviewers' scores agree or disagree, then count the agreeing metrics and name the flagged metrics for three pairs of scores.
-image: /sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
-og:image: /sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
-twitter:image: /sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
+image: sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
+og:image: sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
+twitter:image: sims/inter-rater-agreement-explorer/inter-rater-agreement-explorer.png
 social:
    cards: false
 status: built

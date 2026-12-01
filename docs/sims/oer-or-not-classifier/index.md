@@ -1,9 +1,9 @@
 ---
 title: OER or Not Classifier
 description: Place eleven resource cards in three bins (Open OER, Free but not open, Not free and not open) to see that openness comes from the license, not the price.
-image: /sims/oer-or-not-classifier/oer-or-not-classifier.png
-og:image: /sims/oer-or-not-classifier/oer-or-not-classifier.png
-twitter:image: /sims/oer-or-not-classifier/oer-or-not-classifier.png
+image: sims/oer-or-not-classifier/oer-or-not-classifier.png
+og:image: sims/oer-or-not-classifier/oer-or-not-classifier.png
+twitter:image: sims/oer-or-not-classifier/oer-or-not-classifier.png
 social:
    cards: false
 status: built

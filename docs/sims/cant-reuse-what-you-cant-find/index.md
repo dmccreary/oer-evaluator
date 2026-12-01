@@ -1,9 +1,9 @@
 ---
 title: "You Can't Reuse What You Can't Find"
 description: "A mock search for \"watershed grade 6 reading open license\" shows three resource records: one found and clear, one not found, and one found but unclear."
-image: /sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
-og:image: /sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
-twitter:image: /sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
+image: sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
+og:image: sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
+twitter:image: sims/cant-reuse-what-you-cant-find/cant-reuse-what-you-cant-find.png
 social:
    cards: false
 status: built

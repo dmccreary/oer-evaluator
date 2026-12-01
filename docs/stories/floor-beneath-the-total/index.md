@@ -1,9 +1,9 @@
 ---
 title: The Floor Beneath the Total - The Committee That Learned to Limbo
 description: A game-show comedy about a textbook that scores 88 and still fails the adoption rule, and the department meeting that learns why every metric must clear the floor of 5 before a total means Adopt.
-image: /stories/floor-beneath-the-total/cover.png
-og:image: /stories/floor-beneath-the-total/cover.png
-twitter:image: /stories/floor-beneath-the-total/cover.png
+image: stories/floor-beneath-the-total/cover.png
+og:image: stories/floor-beneath-the-total/cover.png
+twitter:image: stories/floor-beneath-the-total/cover.png
 social:
    cards: false
 ---

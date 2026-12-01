@@ -8,17 +8,11 @@ site_description: 'Objective steps for evaluating open educational resources (OE
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/oer-evaluator/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:title, og:description, og:image,
-# og:type, og:url, and twitter:* meta tags on every page using each page's
-# frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
-# media previews — works without `pip install "mkdocs-material[imaging]"`.
-# If the `social` plugin below is ever enabled, the same hook also rewrites
-# its auto-generated `/assets/images/social/...` URLs to point at the
-# declared cover image. Verify the result with `bk-check-social-cover`.
+# MkDocs-only guard: warns on `mkdocs serve` (Zensical never loads `hooks:`,
+# and the hook stays silent on `mkdocs build`, so `mkdocs build --strict`
+# still passes clean). See hooks/mkdocs_serve_warning.py.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -232,6 +226,7 @@ nav:
 theme:
   name: material
   custom_dir: overrides
+  variant: classic
   static_templates:
     - 404.html
   logo: img/mascot/welcome.png
@@ -325,11 +320,6 @@ exclude_docs: |
   /sims/TODO/
   /workshops/karen-agenda.md
   /workshops/oer-influencer-email-template.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:

@@ -1,9 +1,9 @@
 ---
 title: Reliability and Validity Targets Poster
 description: Explore four archery targets that show reliable and valid, reliable but not valid, valid but not reliable, and neither, then classify six rubric scenarios.
-image: /sims/reliability-validity-targets/reliability-validity-targets.png
-og:image: /sims/reliability-validity-targets/reliability-validity-targets.png
-twitter:image: /sims/reliability-validity-targets/reliability-validity-targets.png
+image: sims/reliability-validity-targets/reliability-validity-targets.png
+og:image: sims/reliability-validity-targets/reliability-validity-targets.png
+twitter:image: sims/reliability-validity-targets/reliability-validity-targets.png
 social:
    cards: false
 status: built

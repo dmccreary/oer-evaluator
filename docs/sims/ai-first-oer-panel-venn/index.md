@@ -1,9 +1,9 @@
 ---
 title: AI-First OER Panel Interest Venn
 description: An interactive Venn diagram of the interests shared by the panelists and host of the proposed online panel "What would an AI-first OER infrastructure look like?"
-image: /sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
-og:image: /sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
-twitter:image: /sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
+image: sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
+og:image: sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
+twitter:image: sims/ai-first-oer-panel-venn/ai-first-oer-panel-venn.png
 social:
    cards: false
 status: built

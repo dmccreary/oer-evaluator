@@ -1,9 +1,9 @@
 ---
 title: "Four Principles, Five Learners"
 description: "Four zones for the WCAG principles Perceivable, Operable, Understandable, and Robust, each pairing an example criterion with the learners it protects."
-image: /sims/pour-principles-learners/pour-principles-learners.png
-og:image: /sims/pour-principles-learners/pour-principles-learners.png
-twitter:image: /sims/pour-principles-learners/pour-principles-learners.png
+image: sims/pour-principles-learners/pour-principles-learners.png
+og:image: sims/pour-principles-learners/pour-principles-learners.png
+twitter:image: sims/pour-principles-learners/pour-principles-learners.png
 social:
    cards: false
 status: built

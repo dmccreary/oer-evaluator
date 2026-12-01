@@ -1,9 +1,9 @@
 ---
 title: Minnesota Nice Is Not a Scoring Method
 description: A graphic-novel comedy about five very polite OER reviewers who score a mediocre textbook between 7 and 9, then learn to score alone, quote evidence, and disagree out loud.
-image: /stories/minnesota-nice-scoring/cover.png
-og:image: /stories/minnesota-nice-scoring/cover.png
-twitter:image: /stories/minnesota-nice-scoring/cover.png
+image: stories/minnesota-nice-scoring/cover.png
+og:image: stories/minnesota-nice-scoring/cover.png
+twitter:image: stories/minnesota-nice-scoring/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Reviewer Bias Spotter
 description: Distinguish the bias shown in each of eight reviewer notes from six named biases and a no-bias option, and learn the defense for each.
-image: /sims/reviewer-bias-spotter/reviewer-bias-spotter.png
-og:image: /sims/reviewer-bias-spotter/reviewer-bias-spotter.png
-twitter:image: /sims/reviewer-bias-spotter/reviewer-bias-spotter.png
+image: sims/reviewer-bias-spotter/reviewer-bias-spotter.png
+og:image: sims/reviewer-bias-spotter/reviewer-bias-spotter.png
+twitter:image: sims/reviewer-bias-spotter/reviewer-bias-spotter.png
 social:
    cards: false
 status: built

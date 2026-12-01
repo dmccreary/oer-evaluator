@@ -1,9 +1,9 @@
 ---
 title: Adopt, Adapt, or Create Pathway Chooser
 description: Use a three-fact rule of thumb to choose adopt, adapt, create, or keep searching for four teacher cases, then explore which facts change the answer.
-image: /sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
-og:image: /sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
-twitter:image: /sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
+image: sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
+og:image: sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
+twitter:image: sims/adopt-adapt-create-pathway-chooser/adopt-adapt-create-pathway-chooser.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: "Reading an Effect Size"
 description: "Three pairs of overlapping bell curves show d of 0.2 (small), 0.5 (medium), and 0.8 (large), with a caution about a pilot whose d was about 1.03."
-image: /sims/reading-an-effect-size/reading-an-effect-size.png
-og:image: /sims/reading-an-effect-size/reading-an-effect-size.png
-twitter:image: /sims/reading-an-effect-size/reading-an-effect-size.png
+image: sims/reading-an-effect-size/reading-an-effect-size.png
+og:image: sims/reading-an-effect-size/reading-an-effect-size.png
+twitter:image: sims/reading-an-effect-size/reading-an-effect-size.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: "Safe to Send? Student Data and AI Services"
 description: "Three chutes sort six items into send it, fix it first, and never send it, with a warning that text sent to an AI service cannot be pulled back."
-image: /sims/safe-to-send/safe-to-send.png
-og:image: /sims/safe-to-send/safe-to-send.png
-twitter:image: /sims/safe-to-send/safe-to-send.png
+image: sims/safe-to-send/safe-to-send.png
+og:image: sims/safe-to-send/safe-to-send.png
+twitter:image: sims/safe-to-send/safe-to-send.png
 social:
    cards: false
 status: built

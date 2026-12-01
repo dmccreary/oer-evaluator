@@ -1,9 +1,9 @@
 ---
 title: "Fork and Pull Request: Two Lanes, Seven Steps"
 description: "A two-lane diagram of the seven steps for improving a resource you do not own: find it, fork it, change your copy, propose the change, review, respond, and merge."
-image: /sims/fork-and-pull-request/fork-and-pull-request.png
-og:image: /sims/fork-and-pull-request/fork-and-pull-request.png
-twitter:image: /sims/fork-and-pull-request/fork-and-pull-request.png
+image: sims/fork-and-pull-request/fork-and-pull-request.png
+og:image: sims/fork-and-pull-request/fork-and-pull-request.png
+twitter:image: sims/fork-and-pull-request/fork-and-pull-request.png
 social:
    cards: false
 status: built

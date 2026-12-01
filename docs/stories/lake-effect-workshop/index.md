@@ -1,9 +1,9 @@
 ---
 title: "The Lake Effect Workshop: Five Evangelists, One Blizzard, 20 Teachers"
 description: "Five OER evangelists from five Minnesota campuses plan a one-day workshop, survive a blizzard and a flickering power grid, and teach 20 teachers to check an AI agent's work."
-image: /stories/lake-effect-workshop/cover.png
-og:image: /stories/lake-effect-workshop/cover.png
-twitter:image: /stories/lake-effect-workshop/cover.png
+image: stories/lake-effect-workshop/cover.png
+og:image: stories/lake-effect-workshop/cover.png
+twitter:image: stories/lake-effect-workshop/cover.png
 social:
    cards: false
 ---

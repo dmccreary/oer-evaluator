@@ -1,9 +1,9 @@
 ---
 title: "Woven or Modular? The Lift-Out Test"
 description: "A woven cloth beside three separate building blocks shows why a quiz that is woven into one page cannot be lifted out, while a modular one can."
-image: /sims/woven-or-modular/woven-or-modular.png
-og:image: /sims/woven-or-modular/woven-or-modular.png
-twitter:image: /sims/woven-or-modular/woven-or-modular.png
+image: sims/woven-or-modular/woven-or-modular.png
+og:image: sims/woven-or-modular/woven-or-modular.png
+twitter:image: sims/woven-or-modular/woven-or-modular.png
 social:
    cards: false
 status: built

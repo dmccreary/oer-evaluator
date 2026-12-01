@@ -1,9 +1,9 @@
 ---
 title: Blue Ribbon Casserole - Two Scoreboards for Every Resource
 description: A graphic-novel comedy in which a librarian judging a county-fair hotdish contest learns that a delicious dish and a shareable recipe are two different scoreboards, just like OER.
-image: /stories/blue-ribbon-casserole/cover.png
-og:image: /stories/blue-ribbon-casserole/cover.png
-twitter:image: /stories/blue-ribbon-casserole/cover.png
+image: stories/blue-ribbon-casserole/cover.png
+og:image: stories/blue-ribbon-casserole/cover.png
+twitter:image: stories/blue-ribbon-casserole/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: NonCommercial Gray Area Sorter
 description: Judge ten uses of a CC BY-NC worksheet as clearly allowed, unclear (ask the owner), or likely not allowed.
-image: /sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
-og:image: /sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
-twitter:image: /sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
+image: sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
+og:image: sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
+twitter:image: sims/noncommercial-gray-area-sorter/noncommercial-gray-area-sorter.png
 social:
    cards: false
 status: built

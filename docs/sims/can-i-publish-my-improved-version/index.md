@@ -1,9 +1,9 @@
 ---
 title: "Can I Publish My Improved Version?"
 description: "A traffic-light card for each license that answers one question: may you publish an improved version, and what must you do?"
-image: /sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
-og:image: /sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
-twitter:image: /sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
+image: sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
+og:image: sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
+twitter:image: sims/can-i-publish-my-improved-version/can-i-publish-my-improved-version.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: Creative Commons License Switches
 description: A panel of three switches (Attribution, ShareAlike, NonCommercial) that shows how each Creative Commons element changes the license name and takes a freedom away from the person who receives the work.
-image: /sims/cc-license-switches/cc-license-switches.png
-og:image: /sims/cc-license-switches/cc-license-switches.png
-twitter:image: /sims/cc-license-switches/cc-license-switches.png
+image: sims/cc-license-switches/cc-license-switches.png
+og:image: sims/cc-license-switches/cc-license-switches.png
+twitter:image: sims/cc-license-switches/cc-license-switches.png
 social:
    cards: false
 status: built

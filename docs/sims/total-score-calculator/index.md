@@ -1,9 +1,9 @@
 ---
 title: Total Score Calculator
 description: Explore how ten metric scores add up to subtotals, a total, a band, and an adoption decision, then calculate the total and decision for five resources.
-image: /sims/total-score-calculator/total-score-calculator.png
-og:image: /sims/total-score-calculator/total-score-calculator.png
-twitter:image: /sims/total-score-calculator/total-score-calculator.png
+image: sims/total-score-calculator/total-score-calculator.png
+og:image: sims/total-score-calculator/total-score-calculator.png
+twitter:image: sims/total-score-calculator/total-score-calculator.png
 social:
    cards: false
 status: built

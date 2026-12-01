@@ -1,9 +1,9 @@
 ---
 title: Quality and Reusability Quadrant Sorter
 description: Place eight resource profiles in one of four quadrants, then see each profile plotted by its quality subtotal and reusability subtotal.
-image: /sims/quality-reusability-quadrant/quality-reusability-quadrant.png
-og:image: /sims/quality-reusability-quadrant/quality-reusability-quadrant.png
-twitter:image: /sims/quality-reusability-quadrant/quality-reusability-quadrant.png
+image: sims/quality-reusability-quadrant/quality-reusability-quadrant.png
+og:image: sims/quality-reusability-quadrant/quality-reusability-quadrant.png
+twitter:image: sims/quality-reusability-quadrant/quality-reusability-quadrant.png
 social:
    cards: false
 status: built

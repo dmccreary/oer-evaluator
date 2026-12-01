@@ -1,9 +1,9 @@
 ---
 title: "Link, Embed, Import, or LTI: Four Ways Into an LMS"
 description: "The same resource moving four ways toward the same generic learning management system: a link, an embed, a Common Cartridge import, and an LTI tool."
-image: /sims/four-ways-into-an-lms/four-ways-into-an-lms.png
-og:image: /sims/four-ways-into-an-lms/four-ways-into-an-lms.png
-twitter:image: /sims/four-ways-into-an-lms/four-ways-into-an-lms.png
+image: sims/four-ways-into-an-lms/four-ways-into-an-lms.png
+og:image: sims/four-ways-into-an-lms/four-ways-into-an-lms.png
+twitter:image: sims/four-ways-into-an-lms/four-ways-into-an-lms.png
 social:
    cards: false
 status: built

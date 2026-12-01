@@ -1,9 +1,9 @@
 ---
 title: "Four Levels of Training Evaluation"
 description: "A four-step staircase of reaction, learning, behavior, and results, with the illustrative evidence for a workshop of 20 teachers at each step."
-image: /sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
-og:image: /sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
-twitter:image: /sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
+image: sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
+og:image: sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
+twitter:image: sims/four-levels-of-training-evaluation/four-levels-of-training-evaluation.png
 social:
    cards: false
 status: built

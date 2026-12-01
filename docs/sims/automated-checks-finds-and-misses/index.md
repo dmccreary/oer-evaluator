@@ -1,9 +1,9 @@
 ---
 title: "What Each Automated Check Can and Cannot Find"
 description: "Four automated tools, each split into what it finds and what it cannot find, with a reminder to keep a human in the loop."
-image: /sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
-og:image: /sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
-twitter:image: /sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
+image: sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
+og:image: sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
+twitter:image: sims/automated-checks-finds-and-misses/automated-checks-finds-and-misses.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: Creative Commons Element Explorer
 description: Switch the ShareAlike, NonCommercial, and NoDerivatives elements on and off, then predict what each resulting license allows.
-image: /sims/cc-element-explorer/cc-element-explorer.png
-og:image: /sims/cc-element-explorer/cc-element-explorer.png
-twitter:image: /sims/cc-element-explorer/cc-element-explorer.png
+image: sims/cc-element-explorer/cc-element-explorer.png
+og:image: sims/cc-element-explorer/cc-element-explorer.png
+twitter:image: sims/cc-element-explorer/cc-element-explorer.png
 social:
    cards: false
 status: built

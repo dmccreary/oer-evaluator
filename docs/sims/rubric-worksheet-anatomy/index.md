@@ -1,9 +1,9 @@
 ---
 title: Anatomy of a Rubric Worksheet
 description: Find the eight parts of a rubric worksheet on a drawing of a printed sheet, then identify each part from a description of how it looks.
-image: /sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
-og:image: /sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
-twitter:image: /sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
+image: sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
+og:image: sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
+twitter:image: sims/rubric-worksheet-anatomy/rubric-worksheet-anatomy.png
 social:
    cards: false
 status: built

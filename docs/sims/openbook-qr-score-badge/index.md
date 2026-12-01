@@ -1,9 +1,9 @@
 ---
 title: OpenBook QR Score Badge
 description: Build and read an OpenBook QR Score badge, the total out of 100 reported with its quality and reusability halves, and save the badge as a PNG.
-image: /sims/openbook-qr-score-badge/openbook-qr-score-badge.png
-og:image: /sims/openbook-qr-score-badge/openbook-qr-score-badge.png
-twitter:image: /sims/openbook-qr-score-badge/openbook-qr-score-badge.png
+image: sims/openbook-qr-score-badge/openbook-qr-score-badge.png
+og:image: sims/openbook-qr-score-badge/openbook-qr-score-badge.png
+twitter:image: sims/openbook-qr-score-badge/openbook-qr-score-badge.png
 social:
    cards: false
 status: built

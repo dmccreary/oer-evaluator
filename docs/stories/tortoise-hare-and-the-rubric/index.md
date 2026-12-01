@@ -1,9 +1,9 @@
 ---
 title: "The Tortoise, the Hare, and the Rubric: A Textbook Review Fable"
 description: "A graphic-novel fable of two colleagues racing to choose one of five textbooks by Friday, one with a red pen and one with an AI agent, and the protocol that lets both win."
-image: /stories/tortoise-hare-and-the-rubric/cover.png
-og:image: /stories/tortoise-hare-and-the-rubric/cover.png
-twitter:image: /stories/tortoise-hare-and-the-rubric/cover.png
+image: stories/tortoise-hare-and-the-rubric/cover.png
+og:image: stories/tortoise-hare-and-the-rubric/cover.png
+twitter:image: stories/tortoise-hare-and-the-rubric/cover.png
 social:
    cards: false
 ---

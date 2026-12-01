@@ -1,9 +1,9 @@
 ---
 title: License Selection Advisor
 description: Apply three questions to choose the license that serves each of seven stated creator goals.
-image: /sims/license-selection-advisor/license-selection-advisor.png
-og:image: /sims/license-selection-advisor/license-selection-advisor.png
-twitter:image: /sims/license-selection-advisor/license-selection-advisor.png
+image: sims/license-selection-advisor/license-selection-advisor.png
+og:image: sims/license-selection-advisor/license-selection-advisor.png
+twitter:image: sims/license-selection-advisor/license-selection-advisor.png
 social:
    cards: false
 status: built

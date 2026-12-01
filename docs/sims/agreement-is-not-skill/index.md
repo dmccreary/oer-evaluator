@@ -1,9 +1,9 @@
 ---
 title: "Agreement Is Not Skill"
 description: "Three panels walk through the Chapter 14 example: 18 of 20 agree, most of that agreement is expected by chance, and kappa is only 0.44."
-image: /sims/agreement-is-not-skill/agreement-is-not-skill.png
-og:image: /sims/agreement-is-not-skill/agreement-is-not-skill.png
-twitter:image: /sims/agreement-is-not-skill/agreement-is-not-skill.png
+image: sims/agreement-is-not-skill/agreement-is-not-skill.png
+og:image: sims/agreement-is-not-skill/agreement-is-not-skill.png
+twitter:image: sims/agreement-is-not-skill/agreement-is-not-skill.png
 social:
    cards: false
 status: built

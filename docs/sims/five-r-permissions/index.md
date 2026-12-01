@@ -1,9 +1,9 @@
 ---
 title: "The 5R Permissions: Five Things You May Do"
 description: "Five panels, one for each of the 5R permissions, each with the plain meaning, the test question to ask, and a classroom scene."
-image: /sims/five-r-permissions/five-r-permissions.png
-og:image: /sims/five-r-permissions/five-r-permissions.png
-twitter:image: /sims/five-r-permissions/five-r-permissions.png
+image: sims/five-r-permissions/five-r-permissions.png
+og:image: sims/five-r-permissions/five-r-permissions.png
+twitter:image: sims/five-r-permissions/five-r-permissions.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: "The Citation That Never Was: A Reference Desk Mystery"
 description: "A librarian chases an AI agent's flawless-looking citation through a catalog search, a journal lookup, a DOI check, and interlibrary loan, and finds a rule worth remembering."
-image: /stories/citation-that-never-was/cover.png
-og:image: /stories/citation-that-never-was/cover.png
-twitter:image: /stories/citation-that-never-was/cover.png
+image: stories/citation-that-never-was/cover.png
+og:image: stories/citation-that-never-was/cover.png
+twitter:image: stories/citation-that-never-was/cover.png
 social:
    cards: false
 ---

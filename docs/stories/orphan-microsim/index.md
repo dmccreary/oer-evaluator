@@ -1,9 +1,9 @@
 ---
 title: The Orphan MicroSim - You Can't Reuse What You Can't Find
 description: A graphic-novel comedy in which a superb slope simulation sits in a folder called untitled-3 until a librarian fills in six fields of metadata and a stranger finds it in four seconds.
-image: /stories/orphan-microsim/cover.png
-og:image: /stories/orphan-microsim/cover.png
-twitter:image: /stories/orphan-microsim/cover.png
+image: stories/orphan-microsim/cover.png
+og:image: stories/orphan-microsim/cover.png
+twitter:image: stories/orphan-microsim/cover.png
 social:
    cards: false
 ---

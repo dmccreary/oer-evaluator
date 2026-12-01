@@ -1,9 +1,9 @@
 ---
 title: "The A/B Test on One Page"
 description: "A left-to-right flow of the whole A/B test: a pool of students is randomly assigned to the original or the improved version, both groups take the same pre-test and post-test, and learning gain is compared."
-image: /sims/ab-test-on-one-page/ab-test-on-one-page.png
-og:image: /sims/ab-test-on-one-page/ab-test-on-one-page.png
-twitter:image: /sims/ab-test-on-one-page/ab-test-on-one-page.png
+image: sims/ab-test-on-one-page/ab-test-on-one-page.png
+og:image: sims/ab-test-on-one-page/ab-test-on-one-page.png
+twitter:image: sims/ab-test-on-one-page/ab-test-on-one-page.png
 social:
    cards: false
 status: built

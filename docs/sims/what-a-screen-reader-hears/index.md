@@ -1,9 +1,9 @@
 ---
 title: "What a Screen Reader Hears"
 description: "A page on the left and speech bubbles on the right show what a screen reader announces for a heading, an image with good alt text, an image with no alt attribute, and an image with an empty alt attribute."
-image: /sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
-og:image: /sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
-twitter:image: /sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
+image: sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
+og:image: sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
+twitter:image: sims/what-a-screen-reader-hears/what-a-screen-reader-hears.png
 social:
    cards: false
 status: built

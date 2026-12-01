@@ -1,9 +1,9 @@
 ---
 title: "Feedback That Teaches"
 description: "One question and one wrong answer, answered four ways, with each message rated against four criteria; only the last one passes all four."
-image: /sims/feedback-that-teaches/feedback-that-teaches.png
-og:image: /sims/feedback-that-teaches/feedback-that-teaches.png
-twitter:image: /sims/feedback-that-teaches/feedback-that-teaches.png
+image: sims/feedback-that-teaches/feedback-that-teaches.png
+og:image: sims/feedback-that-teaches/feedback-that-teaches.png
+twitter:image: sims/feedback-that-teaches/feedback-that-teaches.png
 social:
    cards: false
 status: built

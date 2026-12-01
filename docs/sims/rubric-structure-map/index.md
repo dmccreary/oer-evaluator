@@ -1,9 +1,9 @@
 ---
 title: Ten-Metric Rubric Map
 description: Explore the structure of the ten-metric rubric as a tree, then click the metric that each of ten teacher complaints tests.
-image: /sims/rubric-structure-map/rubric-structure-map.png
-og:image: /sims/rubric-structure-map/rubric-structure-map.png
-twitter:image: /sims/rubric-structure-map/rubric-structure-map.png
+image: sims/rubric-structure-map/rubric-structure-map.png
+og:image: sims/rubric-structure-map/rubric-structure-map.png
+twitter:image: sims/rubric-structure-map/rubric-structure-map.png
 social:
    cards: false
 status: built

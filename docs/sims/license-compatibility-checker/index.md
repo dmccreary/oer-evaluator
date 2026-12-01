@@ -1,9 +1,9 @@
 ---
 title: License Compatibility Checker
 description: Solve ten license-combination problems by finding the license a combined work may carry, or by spotting a conflict or a blocked combination.
-image: /sims/license-compatibility-checker/license-compatibility-checker.png
-og:image: /sims/license-compatibility-checker/license-compatibility-checker.png
-twitter:image: /sims/license-compatibility-checker/license-compatibility-checker.png
+image: sims/license-compatibility-checker/license-compatibility-checker.png
+og:image: sims/license-compatibility-checker/license-compatibility-checker.png
+twitter:image: sims/license-compatibility-checker/license-compatibility-checker.png
 social:
    cards: false
 status: built

@@ -1,9 +1,9 @@
 ---
 title: Anatomy of a License Statement
 description: Find the seven parts of a complete license statement on a drawing of a lesson page footer, then identify each part from a description of how it looks.
-image: /sims/license-statement-anatomy/license-statement-anatomy.png
-og:image: /sims/license-statement-anatomy/license-statement-anatomy.png
-twitter:image: /sims/license-statement-anatomy/license-statement-anatomy.png
+image: sims/license-statement-anatomy/license-statement-anatomy.png
+og:image: sims/license-statement-anatomy/license-statement-anatomy.png
+twitter:image: sims/license-statement-anatomy/license-statement-anatomy.png
 social:
    cards: false
 status: built

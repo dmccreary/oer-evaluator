@@ -1,9 +1,9 @@
 ---
 title: "Source Files and Delivery Files"
 description: "Three zones sort common file formats into good source, usually acceptable, and poor source, with two badges that separate \"is the format open?\" from \"is it a good source for editing?\"."
-image: /sims/source-and-delivery-files/source-and-delivery-files.png
-og:image: /sims/source-and-delivery-files/source-and-delivery-files.png
-twitter:image: /sims/source-and-delivery-files/source-and-delivery-files.png
+image: sims/source-and-delivery-files/source-and-delivery-files.png
+og:image: sims/source-and-delivery-files/source-and-delivery-files.png
+twitter:image: sims/source-and-delivery-files/source-and-delivery-files.png
 social:
    cards: false
 status: built

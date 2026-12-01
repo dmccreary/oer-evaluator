@@ -38,14 +38,16 @@ lives in `docs/img/mascot/character-sheet.md`.
 | Book title | OER Evaluator |
 | Published site | https://dmccreary.github.io/oer-evaluator/ |
 | Repository | https://github.com/dmccreary/oer-evaluator |
-| Site generator | MkDocs Material |
+| Site generator | MkDocs Material (also builds with Zensical; deploys via GitHub Actions using `zensical build`) |
 
 Where things live:
 
 ```
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
-plugins/social_override.py  og:/twitter: meta-tag hook
+overrides/main.html         og:/twitter: meta-tag theme override (works on both
+                             builders; replaces the old plugins/social_override.py
+                             hook, since `hooks:` is unsupported under Zensical)
 docs/chapters/              chapter content, one directory per chapter
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim

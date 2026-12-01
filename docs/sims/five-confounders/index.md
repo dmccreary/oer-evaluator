@@ -1,9 +1,9 @@
 ---
 title: "Five Ways a Test Can Lie to You"
 description: "Five paired panels, one per confounder, each showing a tilted balance scale for how it misleads and a level scale for the defense."
-image: /sims/five-confounders/five-confounders.png
-og:image: /sims/five-confounders/five-confounders.png
-twitter:image: /sims/five-confounders/five-confounders.png
+image: sims/five-confounders/five-confounders.png
+og:image: sims/five-confounders/five-confounders.png
+twitter:image: sims/five-confounders/five-confounders.png
 social:
    cards: false
 status: built

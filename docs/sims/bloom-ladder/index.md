@@ -1,9 +1,9 @@
 ---
 title: "Bloom's Ladder: Six Levels, Measurable Verbs"
 description: "A six-step staircase of the revised Bloom taxonomy with measurable verbs and an example objective for each level, plus a panel on matching outcomes to activities."
-image: /sims/bloom-ladder/bloom-ladder.png
-og:image: /sims/bloom-ladder/bloom-ladder.png
-twitter:image: /sims/bloom-ladder/bloom-ladder.png
+image: sims/bloom-ladder/bloom-ladder.png
+og:image: sims/bloom-ladder/bloom-ladder.png
+twitter:image: sims/bloom-ladder/bloom-ladder.png
 social:
    cards: false
 status: built

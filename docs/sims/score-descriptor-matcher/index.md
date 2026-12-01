@@ -1,9 +1,9 @@
 ---
 title: Score Descriptor Matcher
 description: Apply the scoring descriptors to choose the score band for each of nine observations about a rubric metric.
-image: /sims/score-descriptor-matcher/score-descriptor-matcher.png
-og:image: /sims/score-descriptor-matcher/score-descriptor-matcher.png
-twitter:image: /sims/score-descriptor-matcher/score-descriptor-matcher.png
+image: sims/score-descriptor-matcher/score-descriptor-matcher.png
+og:image: sims/score-descriptor-matcher/score-descriptor-matcher.png
+twitter:image: sims/score-descriptor-matcher/score-descriptor-matcher.png
 social:
    cards: false
 status: built

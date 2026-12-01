@@ -1,9 +1,9 @@
 ---
 title: Evidence or Opinion Sorter
 description: Judge ten review notes as checkable evidence or not evidence yet by looking for a location, an observation, and a rule.
-image: /sims/evidence-quality-sorter/evidence-quality-sorter.png
-og:image: /sims/evidence-quality-sorter/evidence-quality-sorter.png
-twitter:image: /sims/evidence-quality-sorter/evidence-quality-sorter.png
+image: sims/evidence-quality-sorter/evidence-quality-sorter.png
+og:image: sims/evidence-quality-sorter/evidence-quality-sorter.png
+twitter:image: sims/evidence-quality-sorter/evidence-quality-sorter.png
 social:
    cards: false
 status: built

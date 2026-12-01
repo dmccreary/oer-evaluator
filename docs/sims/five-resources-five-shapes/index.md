@@ -1,9 +1,9 @@
 ---
 title: "Five Resources, Five Shapes"
 description: "Five radar charts, one for each resource in the Chapter 3 total score example, showing that equal totals can hide very different shapes."
-image: /sims/five-resources-five-shapes/five-resources-five-shapes.png
-og:image: /sims/five-resources-five-shapes/five-resources-five-shapes.png
-twitter:image: /sims/five-resources-five-shapes/five-resources-five-shapes.png
+image: sims/five-resources-five-shapes/five-resources-five-shapes.png
+og:image: sims/five-resources-five-shapes/five-resources-five-shapes.png
+twitter:image: sims/five-resources-five-shapes/five-resources-five-shapes.png
 social:
    cards: false
 status: built

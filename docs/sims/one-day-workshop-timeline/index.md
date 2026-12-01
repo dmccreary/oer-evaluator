@@ -1,9 +1,9 @@
 ---
 title: "A One-Day Workshop Timeline"
 description: "A horizontal timeline from 8:30 to 3:30 built from the chapter's sample agenda, with block widths in proportion to time and a token for what teachers leave with."
-image: /sims/one-day-workshop-timeline/one-day-workshop-timeline.png
-og:image: /sims/one-day-workshop-timeline/one-day-workshop-timeline.png
-twitter:image: /sims/one-day-workshop-timeline/one-day-workshop-timeline.png
+image: sims/one-day-workshop-timeline/one-day-workshop-timeline.png
+og:image: sims/one-day-workshop-timeline/one-day-workshop-timeline.png
+twitter:image: sims/one-day-workshop-timeline/one-day-workshop-timeline.png
 social:
    cards: false
 status: built

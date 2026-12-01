@@ -1,9 +1,9 @@
 ---
 title: Attribution Statement Checker
 description: Assess eight attribution statements by marking exactly which of five parts (title, author, source, license, change note) are missing.
-image: /sims/attribution-statement-checker/attribution-statement-checker.png
-og:image: /sims/attribution-statement-checker/attribution-statement-checker.png
-twitter:image: /sims/attribution-statement-checker/attribution-statement-checker.png
+image: sims/attribution-statement-checker/attribution-statement-checker.png
+og:image: sims/attribution-statement-checker/attribution-statement-checker.png
+twitter:image: sims/attribution-statement-checker/attribution-statement-checker.png
 social:
    cards: false
 status: built

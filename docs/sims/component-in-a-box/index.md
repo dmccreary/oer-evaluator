@@ -1,9 +1,9 @@
 ---
 title: "Component in a Box"
 description: "An exploded view of a cardboard box holding the six parts of the Chapter 18 quiz package, with a broken link outside the box and three finished boxes for Watershed Basics v1.1."
-image: /sims/component-in-a-box/component-in-a-box.png
-og:image: /sims/component-in-a-box/component-in-a-box.png
-twitter:image: /sims/component-in-a-box/component-in-a-box.png
+image: sims/component-in-a-box/component-in-a-box.png
+og:image: sims/component-in-a-box/component-in-a-box.png
+twitter:image: sims/component-in-a-box/component-in-a-box.png
 social:
    cards: false
 status: built

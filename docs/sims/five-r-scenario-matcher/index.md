@@ -1,9 +1,9 @@
 ---
 title: Five R Scenario Matcher
 description: Match ten everyday teacher actions to the one of the five R permissions (retain, reuse, revise, remix, redistribute) that each action uses.
-image: /sims/five-r-scenario-matcher/five-r-scenario-matcher.png
-og:image: /sims/five-r-scenario-matcher/five-r-scenario-matcher.png
-twitter:image: /sims/five-r-scenario-matcher/five-r-scenario-matcher.png
+image: sims/five-r-scenario-matcher/five-r-scenario-matcher.png
+og:image: sims/five-r-scenario-matcher/five-r-scenario-matcher.png
+twitter:image: sims/five-r-scenario-matcher/five-r-scenario-matcher.png
 social:
    cards: false
 status: built
